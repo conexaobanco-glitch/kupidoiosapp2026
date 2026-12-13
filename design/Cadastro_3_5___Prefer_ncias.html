@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="pt"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro 3/5 — Preferências — Kupido</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3fc6d9ba710cf429===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'kupido-pink': '#E10064',
+        'kupido-violet': '#8700F7',
+        'success': '#0F8941',
+        'on-success': '#060606',
+        'light-primary': '#B3004E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E10064',
+        'light-on-primary-container': '#FFF7F7',
+        'light-secondary': '#6700BF',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8700F7',
+        'light-on-secondary-container': '#E9D4FF',
+        'light-tertiary': '#00682F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00843D',
+        'light-on-tertiary-container': '#E7FFE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#28171A',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F1D3D7',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F1',
+        'light-surface-container': '#FFE9EB',
+        'light-surface-container-high': '#FFE1E5',
+        'light-surface-container-highest': '#FADBDF',
+        'light-on-surface': '#28171A',
+        'light-surface-variant': '#FFD9DF',
+        'light-on-surface-variant': '#5B3F45',
+        'light-outline': '#906F74',
+        'light-outline-variant': '#E4BDC3',
+        'light-inverse-surface': '#3E2B2F',
+        'light-inverse-on-surface': '#FFECEE',
+        'light-inverse-primary': '#FFB1C1',
+        'dark-primary': '#FFB1C1',
+        'dark-on-primary': '#660029',
+        'dark-primary-container': '#E10064',
+        'dark-on-primary-container': '#FFF7F7',
+        'dark-secondary': '#D9B9FF',
+        'dark-on-secondary': '#460085',
+        'dark-secondary-container': '#8C0EFF',
+        'dark-on-secondary-container': '#EFDEFF',
+        'dark-tertiary': '#71DC8A',
+        'dark-on-tertiary': '#003916',
+        'dark-tertiary-container': '#00843D',
+        'dark-on-tertiary-container': '#E7FFE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1F0F12',
+        'dark-on-background': '#FADBDF',
+        'dark-surface': '#1F0F12',
+        'dark-surface-dim': '#1F0F12',
+        'dark-surface-bright': '#483438',
+        'dark-surface-container-lowest': '#190A0D',
+        'dark-surface-container-low': '#28171A',
+        'dark-surface-container': '#2C1B1E',
+        'dark-surface-container-high': '#382528',
+        'dark-surface-container-highest': '#433033',
+        'dark-on-surface': '#FADBDF',
+        'dark-surface-variant': '#5B3F45',
+        'dark-on-surface-variant': '#E4BDC3',
+        'dark-outline': '#AB888E',
+        'dark-outline-variant': '#5B3F45',
+        'dark-inverse-surface': '#FADBDF',
+        'dark-inverse-on-surface': '#3E2B2F',
+        'dark-inverse-primary': '#BC0052',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'step-transition': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'step-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'step-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-background">
+
+    <!-- Sticky Stepper Header -->
+    <header class="sticky top-0 z-20 bg-light-background border-b border-light-outline-variant px-page-margin pt-4 pb-3 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <a href="../cadastro-etapa-2/CadastroEtapa2.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Voltar para etapa 2" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-7 h-7 rounded-sm overflow-hidden shrink-0" aria-hidden="true">
+            <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="kupido-grad-step3" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#E10064"></stop>
+                  <stop offset="100%" stop-color="#8700F7"></stop>
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="100" height="100" rx="26" fill="url(#kupido-grad-step3)"></rect>
+              <path d="M31 24C31 22.3431 32.3431 21 34 21H42C43.6569 21 45 22.3431 45 24V46.5L63.5 22.4C64.4 21.2 65.8 20.5 67.3 20.5H75.2C77.3 20.5 78.5 22.9 77.2 24.6L57.5 49.5L78.4 75.3C79.8 77 78.6 79.5 76.4 79.5H68.1C66.5 79.5 65 78.8 64.1 77.5L45 53V76C45 77.6569 43.6569 79 42 79H34C32.3431 79 31 77.6569 31 76V24Z" fill="#FFFFFF"></path>
+            </svg>
+          </div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kupido</span>
+        </div>
+
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">Etapa 3 de 5</span>
+      </div>
+
+      <nav aria-label="Progresso do cadastro" class="grid grid-cols-5 gap-1.5">
+        <a href="../cadastro/Cadastro.html" aria-label="Etapa 1" class="h-1.5 rounded-full bg-gradient-to-r from-kupido-pink to-kupido-violet"></a>
+        <a href="../cadastro-etapa-2/CadastroEtapa2.html" aria-label="Etapa 2" class="h-1.5 rounded-full bg-gradient-to-r from-kupido-pink to-kupido-violet"></a>
+        <span aria-current="step" class="h-1.5 rounded-full bg-gradient-to-r from-kupido-pink to-kupido-violet"></span>
+        <a href="../cadastro-etapa-4/CadastroEtapa4.html" aria-label="Etapa 4" class="h-1.5 rounded-full bg-light-surface-container-highest"></a>
+        <a href="../cadastro-etapa-5/CadastroEtapa5.html" aria-label="Etapa 5" class="h-1.5 rounded-full bg-light-surface-container-highest"></a>
+      </nav>
+    </header>
+
+    <main class="flex-1 px-page-margin py-6 pb-28">
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">
+            Preferências de relacionamento
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Diga-nos o que procura para mostrarmos as pessoas certas.
+          </p>
+        </div>
+
+        <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xl">
+          <!-- 16. O que procura? -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">O que procura?</span>
+            <div class="flex flex-wrap gap-gutter-sm" data-single-group="lookingFor">
+              <button type="button" data-component-id="chip-action-selected" data-component-type="chip" data-component-variant="action" aria-pressed="true" class="choice-chip px-gutter-lg py-2 rounded-full border border-light-primary bg-light-surface-variant text-light-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Namoro sério</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="choice-chip px-gutter-lg py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Relacionamento casual</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="choice-chip px-gutter-lg py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Amizade</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="choice-chip px-gutter-lg py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Conhecer pessoas novas</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="choice-chip px-gutter-lg py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Casamento</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 17. Quem deseja conhecer? -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Quem deseja conhecer?</span>
+            <div class="grid grid-cols-3 gap-gutter-sm" data-single-group="interestedIn">
+              <button type="button" data-component-id="chip-action-selected" data-component-type="chip" data-component-variant="action" aria-pressed="true" class="choice-chip py-2 px-3 rounded-full border border-light-primary bg-light-surface-variant text-light-primary font-label text-label-md text-center transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Homens</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="choice-chip py-2 px-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md text-center transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Mulheres</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="choice-chip py-2 px-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md text-center transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Ambos</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 18. Faixa etária de interesse -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Faixa etária de interesse</span>
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Idade mínima</span>
+                <input type="number" min="18" max="99" value="22" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-2 focus:ring-light-surface-variant focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Idade máxima</span>
+                <input type="number" min="18" max="99" value="35" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-2 focus:ring-light-surface-variant focus:outline-none">
+              </label>
+            </div>
+          </div>
+
+          <!-- 19. Distância máxima (km) -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Distância máxima (km)</span>
+              <span id="distance-value" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">30 km</span>
+            </div>
+            <input id="distance-slider" type="range" min="5" max="150" value="30" class="w-full accent-kupido-pink cursor-pointer">
+            <div class="flex justify-between font-body text-body-sm text-light-on-surface-variant tabular-nums">
+              <span>5 km</span>
+              <span>150 km</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom Action Bar -->
+    <footer class="fixed bottom-0 left-0 right-0 z-20 bg-light-background border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto px-page-margin py-3.5 flex items-center gap-gutter-md">
+        <a href="../cadastro-etapa-2/CadastroEtapa2.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="px-gutter-xl py-3.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low active:scale-[0.98] transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Anterior</span>
+        </a>
+
+        <a href="../cadastro-etapa-4/CadastroEtapa4.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-gradient-to-r from-kupido-pink to-kupido-violet text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">Continuar</span>
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const distSlider = document.getElementById('distance-slider');
+      const distValue = document.getElementById('distance-value');
+      if (distSlider && distValue) {
+        distSlider.addEventListener('input', function () {
+          distValue.textContent = distSlider.value + ' km';
+        });
+      }
+      document.querySelectorAll('[data-single-group]').forEach(function (group) {
+        group.querySelectorAll('.choice-chip').forEach(function (chip) {
+          chip.addEventListener('click', function () {
+            group.querySelectorAll('.choice-chip').forEach(function (c) {
+              c.setAttribute('aria-pressed', 'false');
+              c.classList.remove('border-light-primary', 'bg-light-surface-variant', 'text-light-primary');
+              c.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            });
+            chip.setAttribute('aria-pressed', 'true');
+            chip.classList.add('border-light-primary', 'bg-light-surface-variant', 'text-light-primary');
+            chip.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          });
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

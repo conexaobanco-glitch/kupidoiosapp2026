@@ -12,6 +12,9 @@ workflows:
       - name: Install project dependencies
         script: npm ci
 
+      - name: Build React application
+        script: npm run build
+
       - name: Sync Capacitor iOS
         script: npx cap sync ios
 
